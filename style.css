@@ -1,0 +1,35 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root {
+  --bg-color: pink;
+}
+
+body {
+    height: 100dvh;
+    display: grid;
+    place-content: center;
+    transition: 1s;
+}
+
+.conteiner{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 300px;
+}
+
+.conteiner input {
+    font-size: 2rem;
+    text-align: center;
+}
+
+.conteiner button {
+    padding-block: 8px;
+}
+
+.cor {
+    background-color: var(--bg-color);
+}
